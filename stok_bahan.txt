@@ -1,0 +1,5 @@
+1 B01 Susu_Liquid_Es_Krim 150000.00 ml 50.00
+2 T01 Oreo_Crumbs 25000.00 gram 120.00
+3 P01 Cup_Plastik_Mixue 500.00 pcs 300.00
+3 P02 Sendok_Plastik 600.00 pcs 150.00
+3 P03 Es_Batu_Kristal 80000.00 gram 10.00

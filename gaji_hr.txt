@@ -1,0 +1,4 @@
+admin_dian 50000 160 5e+006
+kasir_budi 25000 172 2e+006
+gudang_ahmad 23000 168 1.5e+006
+inez_admin 200000 0 0
